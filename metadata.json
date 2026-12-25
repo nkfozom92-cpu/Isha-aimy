@@ -1,0 +1,6 @@
+{
+  "name": "ISHA AI",
+  "description": "Futuristic AI voice assistant with a live animated energy orb, Gemini REST integration, and encrypted long-term memory in English, Hinglish, and Hindi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

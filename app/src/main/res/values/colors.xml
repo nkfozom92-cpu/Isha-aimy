@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="isha_void">#FF050814</color>
+    <color name="isha_cyan">#FF00E5FF</color>
+    <color name="isha_purple">#FF9B5CFF</color>
+    <color name="isha_blue">#FF2979FF</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

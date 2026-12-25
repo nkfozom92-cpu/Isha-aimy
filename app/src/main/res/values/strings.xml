@@ -1,0 +1,107 @@
+<resources>
+    <string name="app_name">ISHA AI</string>
+    <string name="brand_isha">ISHA</string>
+    <string name="accessibility_service_label">ISHA Screen Reader</string>
+    <string name="accessibility_service_description">Optional voice phone-control helper for ISHA AI. Reads visible non-password screen text and performs Back, Home, Recents, Scroll, Tap, and Type only when you explicitly ask. External screen text is treated as untrusted and cannot save memories, send messages, or bypass confirmations.</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Orb</string>
+    <string name="nav_chat">Chat</string>
+    <string name="nav_mic">Microphone</string>
+    <string name="nav_memory">Memory</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Orb States -->
+    <string name="status_idle">Ready</string>
+    <string name="status_listening">Listening…</string>
+    <string name="status_thinking">Thinking…</string>
+    <string name="status_speaking">Speaking…</string>
+    <string name="status_error">Needs attention</string>
+    <string name="home_setup_key_hint">Add your Gemini API key in Settings to begin</string>
+    <string name="home_tap_mic_hint">Tap the mic to speak or chat to type</string>
+    <string name="home_stop_listening">Tap mic to stop</string>
+    <string name="home_cancel_action">Cancel</string>
+    <string name="home_orb_content_desc">ISHA AI animated energy orb</string>
+
+    <!-- Chat -->
+    <string name="chat_title">Conversation</string>
+    <string name="chat_subtitle">Short-term session history</string>
+    <string name="chat_empty_title">Start a conversation with ISHA</string>
+    <string name="chat_empty_subtitle">Try saying “Remember that my favourite colour is blue” or “Mera favourite colour yaad rakhna.”</string>
+    <string name="chat_input_placeholder">Message ISHA in English, Hinglish, or Hindi…</string>
+    <string name="chat_send_desc">Send message</string>
+    <string name="chat_clear_desc">Clear conversation</string>
+    <string name="chat_clear_title">Clear conversation?</string>
+    <string name="chat_clear_message">This clears only the short-term chat history. Your long-term memories stay safe.</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_confirm">Allow</string>
+    <string name="action_save">Save</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_add">Add</string>
+    <string name="action_close">Close</string>
+
+    <!-- Memory -->
+    <string name="memory_title">Long-Term Memory</string>
+    <string name="memory_subtitle">Encrypted on-device via Android Keystore</string>
+    <string name="memory_search_placeholder">Search memories (EN, Hinglish, HI)…</string>
+    <string name="memory_privacy_notice">Memories are encrypted locally and never uploaded for storage. Only relevant snippets are included in Gemini API prompts when needed to answer your question. Passwords, OTPs, PINs, API keys, and payment details are never stored.</string>
+    <string name="memory_empty_title">No saved memories yet</string>
+    <string name="memory_empty_subtitle">Tell ISHA “Remember that…” or “Yaad rakhna…” or tap + to add one manually.</string>
+    <string name="memory_no_matches">No memories match your search.</string>
+    <string name="memory_add_title">Add Memory</string>
+    <string name="memory_edit_title">Edit Memory</string>
+    <string name="memory_field_content">What should ISHA remember?</string>
+    <string name="memory_field_category">Category</string>
+    <string name="memory_clear_all_title">Clear all memories?</string>
+    <string name="memory_clear_all_message">This permanently deletes every saved long-term memory from this device.</string>
+    <string name="memory_clear_all_desc">Clear all memories</string>
+    <string name="memory_add_desc">Add a new memory</string>
+    <string name="memory_sensitive_blocked">For your safety, passwords, OTPs, PINs, API keys, and payment credentials cannot be saved to memory.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_subtitle">API key, model, voice &amp; privacy</string>
+    <string name="settings_api_section">Gemini REST API</string>
+    <string name="settings_api_key_label">Gemini API Key</string>
+    <string name="settings_api_key_placeholder">Enter your AI Studio / Gemini key</string>
+    <string name="settings_api_key_saved">Key stored encrypted on device</string>
+    <string name="settings_api_key_missing">No API key configured</string>
+    <string name="settings_test_connection">Test Connection</string>
+    <string name="settings_model_label">Model</string>
+    <string name="settings_model_custom_label">Custom Model ID</string>
+    <string name="settings_voice_section">Voice &amp; Language</string>
+    <string name="settings_tts_enabled">Speak responses aloud</string>
+    <string name="settings_language_label">Response &amp; speech language</string>
+    <string name="settings_permissions_section">Permissions &amp; Screen Reading</string>
+    <string name="settings_mic_permission">Microphone permission</string>
+    <string name="settings_grant_permission">Grant</string>
+    <string name="settings_permission_granted">Granted</string>
+    <string name="settings_permission_denied">Required for voice input</string>
+    <string name="settings_accessibility_title">Screen Reader Service</string>
+    <string name="settings_accessibility_enabled">Enabled</string>
+    <string name="settings_accessibility_disabled">Optional — Disabled</string>
+    <string name="settings_accessibility_open">Open Settings</string>
+    <string name="settings_privacy_section">Security &amp; Data Privacy</string>
+    <string name="settings_privacy_body">Your API key and long-term memories are encrypted with AES-256-GCM using the Android Keystore and excluded from cloud backups. When you ask a question, only the most relevant memory snippets are sent to Google’s Gemini API to generate your answer.</string>
+    <string name="settings_clear_key">Remove Key</string>
+
+    <!-- Confirmation Dialog -->
+    <string name="confirm_action_title">Confirm Action</string>
+    <string name="confirm_memory_delete_title">Confirm Memory Deletion</string>
+
+    <!-- Floating Button Overlay -->
+    <string name="settings_floating_title">Floating Quick Button</string>
+    <string name="settings_floating_active">Active over home screen &amp; apps</string>
+    <string name="settings_floating_off">Show draggable button on home screen</string>
+    <string name="settings_floating_permission">Allow Display over other apps</string>
+    <string name="floating_notification_channel">ISHA Floating Button</string>
+    <string name="floating_notification_title">ISHA Quick Button Active</string>
+    <string name="floating_notification_text">Tap the floating orb anytime for voice, screen reading, or chat.</string>
+    <string name="floating_orb_desc">ISHA floating quick-control button</string>
+    <string name="floating_action_voice">Speak to ISHA</string>
+    <string name="floating_action_read_screen">Read Screen</string>
+    <string name="floating_action_chat">Open Chat</string>
+    <string name="floating_action_stop">Hide Button</string>
+</resources>
